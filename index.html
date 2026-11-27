@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shrutha P S - Resume</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #2e2e3a;
+    font-size: 10.5pt;
+    line-height: 1.4;
+    background: #ffffff;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 14mm 16mm 12mm 16mm;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+  }
+  .page:last-child { page-break-after: auto; }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #c9bfe0;
+    padding-bottom: 8mm;
+    margin-bottom: 4mm;
+  }
+  h1 {
+    margin: 0;
+    font-size: 26pt;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+    color: #3d3558;
+  }
+  .contact { margin-top: 3mm; font-size: 9.5pt; color: #4a4a5a; line-height: 1.7; }
+  .contact span { color: #6b6280; }
+  .photo {
+    width: 30mm;
+    height: 38mm;
+    object-fit: cover;
+    border: 1px solid #d8d0e8;
+    border-radius: 2px;
+    margin-left: 6mm;
+    flex-shrink: 0;
+  }
+  h2 {
+    margin: 5mm 0 2mm 0;
+    font-size: 11pt;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #5b4f7a;
+    border-bottom: 1px solid #e3ddef;
+    padding-bottom: 1mm;
+  }
+  p { margin: 0 0 1.5mm 0; text-align: justify; }
+  .entry { margin-bottom: 3.2mm; page-break-inside: avoid; }
+  .entry-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .entry-title { font-weight: bold; color: #2e2e3a; }
+  .entry-meta { color: #6b6280; font-size: 9.5pt; font-style: italic; }
+  .tech { font-size: 9.5pt; color: #5b4f7a; margin-top: 1mm; }
+  ul { margin: 1mm 0 0 0; padding-left: 5mm; }
+  li { margin-bottom: 0.8mm; text-align: justify; }
+  .skills-grid { display: grid; grid-template-columns: 44mm 1fr; row-gap: 1.5mm; }
+  .skills-grid .label { color: #5b4f7a; }
+  .summary { text-align: justify; }
+  ul.cert li { text-align: left; }
+  .label-inline { color: #5b4f7a; }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <header>
+    <div>
+      <h1>Shrutha P S</h1>
+      <div class="contact">
+        <span>Email:</span> 2024is_shruthaps_d@nie.ac.in<br>
+        <span>Phone:</span> +91 77950 43495<br>
+        <span>GitHub:</span> github.com/shruthaps
+      </div>
+    </div>
+  </header>
+
+  <h2>Summary</h2>
+  <p class="summary">Information Science &amp; Engineering undergraduate at The National Institute of Engineering, Mysuru, with a CGPA of 9.23 out of 10. Builds full-stack web and mobile applications and data dashboards using JavaScript, React, Node.js, Python and SQL, including an AI-integrated learning management system, a healthcare appointment app and a screen-time app.</p>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">B.E. in Information Science &amp; Engineering</span>
+      <span class="entry-meta">2024 &ndash; 2028</span>
+    </div>
+    <div>The National Institute of Engineering, Mysuru</div>
+    <div>CGPA: 9.23 / 10 (SGPA: 9.35, 9.33, 9.33, 8.90 for the first four semesters)</div>
+    <div><span class="label-inline">Relevant coursework:</span> Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">12th Standard</span>
+      <span class="entry-meta">Percentage: 97.5%</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">10th Standard</span>
+      <span class="entry-meta">Percentage: 97.12%</span>
+    </div>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">MyMoodle &mdash; AI-Integrated Learning Management System</span>
+      <span class="entry-meta">Team of 4</span>
+    </div>
+    <ul>
+      <li>Built an LMS with courses, study materials and quizzes. It uses LLM-based analysis to detect weak topics and recommend what to revise.</li>
+      <li>Added OCR-based marks entry from scanned answer sheets, with a report-and-verify flow so that only teachers can correct marks.</li>
+      <li>Owned authentication, role-based dashboards and the timetable module.</li>
+    </ul>
+    <div class="tech">Tech: React (Vite), Node.js, Express, MySQL (Docker), JWT authentication, LLM APIs, OCR</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">AeroTrack &mdash; Aircraft Maintenance and Tools Management System</span>
+    </div>
+    <ul>
+      <li>Built a serverless system to track aircraft maintenance schedules and alerts, and tool check-in and check-out with calibration tracking.</li>
+      <li>Used a cloud-native architecture with monitoring and notifications, designed to run within AWS free-tier limits.</li>
+    </ul>
+    <div class="tech">Tech: AWS Lambda (Node.js), API Gateway, DynamoDB, S3, CloudWatch, SNS, IAM, HTML, CSS, JavaScript</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">CareSync &mdash; Doctor&ndash;Patient Appointment and Emergency App</span>
+      <span class="entry-meta">Team of 3</span>
+    </div>
+    <ul>
+      <li>Built a healthcare appointment app with a symptom matcher that recommends relevant doctors and specialties.</li>
+      <li>Designed a safety check that spots red-flag emergency symptoms and redirects the user to the emergency flow.</li>
+      <li>Built the emergency SOS feature, which shares the user's location and finds the nearest hospital on a map.</li>
+    </ul>
+    <div class="tech">Tech: React Native (Expo), Node.js, Express, MongoDB Atlas, Google Maps API</div>
+  </div>
+</div>
+
+<div class="page">
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Earthquake Risk Dashboard &mdash; Data Visualization and Machine Learning</span>
+    </div>
+    <ul>
+      <li>Analysed USGS earthquake data (magnitude 4.5 and above, 2015&ndash;2025) and built interactive Overview and Deep Dive dashboards.</li>
+      <li>Built an XGBoost model that estimates monthly earthquake counts for each grid cell. It reduced mean absolute error by 21.5% against a previous-month baseline.</li>
+    </ul>
+    <div class="tech">Tech: Tableau Public, Python (Pandas), XGBoost, Excel, GitHub</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Dearly &mdash; AI-Powered Personal Digital Diary</span>
+    </div>
+    <ul>
+      <li>Developed a full-stack digital diary where users record experiences, memories and emotions, with customizable themes, photo attachments and date-based memory search.</li>
+      <li>Integrated the Google Gemini API to give personalized insights from journal entries and help users reflect on their personal growth.</li>
+      <li>Deployed the application on AWS EC2.</li>
+    </ul>
+    <div class="tech">Tech: React, Vite, Node.js, Express.js, SQLite, Google Gemini API, AWS EC2</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">DigitalDetox &mdash; Screen Time Rewards App</span>
+    </div>
+    <ul>
+      <li>Built a mobile app that rewards users for staying within their screen time goals, encouraging healthier phone habits.</li>
+    </ul>
+    <div class="tech">Tech: React Native (Expo), Node.js, Express, MySQL (10-table schema), Firebase authentication and notifications</div>
+  </div>
+
+  <h2>Certifications</h2>
+  <ul class="cert">
+    <li><b>Learn Java Programming &ndash; Beginner to Master</b>, Udemy (instructor Abdul Bari), 61.5 hours, Nov 2026</li>
+    <li><b>The Complete Full-Stack Web Development Bootcamp</b>, Udemy (instructor Dr. Angela Yu), 62 hours, Nov 2026</li>
+    <li><b>Data Structures in C</b>, University of Michigan via Coursera, Jan 2026 (verify: coursera.org/verify/XFO9Z54KBRLO)</li>
+  </ul>
+
+  <h2>Technical Skills</h2>
+  <div class="skills-grid">
+    <div class="label">Languages</div>
+    <div>Java, C, Python, JavaScript, SQL, HTML, CSS</div>
+    <div class="label">Databases</div>
+    <div>PostgreSQL, MySQL</div>
+    <div class="label">Frameworks and Tools</div>
+    <div>React.js, FastAPI, Bootstrap, Docker, AWS, Git, Postman, Tableau, REST APIs</div>
+    <div class="label">AI / ML</div>
+    <div>LLM Workflows, AI Agents, Prompt Analysis, Text Preprocessing</div>
+  </div>
+</div>
+
+</body>
+</html>
